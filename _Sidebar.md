@@ -1,1 +1,2 @@
-[Install](https://github.com/EloiStree/2019_10_04_KissYourPuppets/issues/1)
+- [Install](https://github.com/EloiStree/2019_10_04_KissYourPuppets/issues/1)
+- [Links](Links)

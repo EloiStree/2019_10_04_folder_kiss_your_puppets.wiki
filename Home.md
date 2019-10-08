@@ -1,2 +1,3 @@
-Welcome to the 2019_10_04_KissYourPuppets wiki!
-![Image de prof](https://blog.francetvinfo.fr/l-instit-humeurs/files/2015/04/2015-04-11_122755.jpg)
+# Kiss Your puppets
+![Presentation](https://img.itch.zone/aW1hZ2UvNDkzNDI4LzI1NTE4MjUucG5n/original/kfqERX.png)
+## Welcome to you young sibling.

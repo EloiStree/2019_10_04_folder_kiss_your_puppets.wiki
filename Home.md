@@ -3,5 +3,5 @@
 ## Welcome to you
 Are you ready to improvise ?  
 Don't be afraid, we are going to learn you the way of the hand !  
-![Dark Kermit](https://i.kym-cdn.com/entries/icons/original/000/021/668/kermit.jpg)
+![Dark Kermit](https://media1.tenor.com/images/5a339c645f67aba9f1c8c3f0d642ea88/tenor.gif?itemid=13048146)
 
